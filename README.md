@@ -33,6 +33,18 @@ A full business analysis cycle on an IT service request process: model the curre
 
 That fifth and sixth item together are the interesting ones: the process wasn't slow because people were slow, it was slow because the workflow forced people to wait on each other for no structural reason.
 
+### AS-IS — the current process
+
+[![AS-IS BPMN model of the IT service request process across four actors](process-modelling/diagrams/q1-q2-as-is-process.jpg)](process-modelling/diagrams/q1-q2-as-is-process.jpg)
+
+### TO-BE — re-engineered
+
+[![TO-BE BPMN model introducing a central task management system and parallelising the network administrator and support officer work](process-modelling/diagrams/q4-reengineered-to-be.jpg)](process-modelling/diagrams/q4-reengineered-to-be.jpg)
+
+Compare the two lower swimlanes. In the AS-IS the Computer Support Officer cannot start until the Network Systems Administrator finishes, even though neither depends on the other's output. In the TO-BE both run in parallel behind the CTM system, and account creation and network setup collapse from separate manual tasks into single gateway-driven steps.
+
+Subprocess decompositions are in [`process-modelling/diagrams/`](process-modelling/diagrams/) — process request form, configure PC, run EHS system.
+
 ### Files
 
 ```
@@ -64,6 +76,18 @@ Group A6. A subscription streaming service with a preference-driven recommendati
 | `burndown-chart.xlsx` / `.png` | Sprint burndown tracking |
 | `team-roles.png` | Role allocation and rotation across sprints |
 | `group-charter.pdf` | Team charter and ways of working |
+
+### Estimation
+
+![Planning poker estimation round — story point voting across the team](agile-delivery/planning-poker-estimates.png)
+
+### Sprint 1 burndown — and what it actually showed
+
+![Sprint 1 burndown chart — work remaining flatlined at 20 story points against a target velocity of 28](agile-delivery/burndown-chart.png)
+
+This sprint missed. Target velocity was 28 story points; we completed 5. The blue line barely moves after day 3 and flatlines from day 7.
+
+I'm including it rather than a tidier chart because reading a burndown honestly is the skill, and a flat line is the most informative shape it can take. Ours said the problem wasn't pace — it was that stories were committed before they were properly broken down, so work sat blocked rather than progressing. The fix was in refinement, not in working harder, and that shaped how we sized the backlog in later sprints.
 
 ---
 
